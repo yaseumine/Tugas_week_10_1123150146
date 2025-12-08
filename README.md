@@ -16,9 +16,9 @@ Aplikasi Flutter sederhana untuk mendemonstrasikan fitur Login menggunakan **Fir
 
 Berikut adalah bukti bahwa aplikasi berhasil terhubung dengan Firebase:
 
-|            Halaman Login             |         Dialog Login Sukses          |       Firebase Console       |
-| :----------------------------------: | :----------------------------------: | :--------------------------: |
-|      _(Ganti gambar_login.png)_      |     _(Ganti gambar_sukses.png)_      | _(Ganti gambar_console.png)_ |
+|            Halaman Login             |         Dialog Login Sukses          | Firebase Console |
+| :----------------------------------: | :----------------------------------: | :--------------: |
+|      _(Ganti gambar_login.png)_      |     _(Ganti gambar_sukses.png)_      |
 | ![Login UI](assets/gambar_login.png) | ![Success](assets/gambar_sukses.png) |
 
 > _Catatan: Gambar disimpan di dalam folder `assets/`._
