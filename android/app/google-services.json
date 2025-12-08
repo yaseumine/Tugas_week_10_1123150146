@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "612268855960",
+    "project_id": "myprojectapp-be3df",
+    "storage_bucket": "myprojectapp-be3df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612268855960:android:e115ffeb2008a9b3f836ed",
+        "android_client_info": {
+          "package_name": "com.coba.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOy-9WbMoRdluJXuC92Yr9wuVOS0nBw4w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612268855960:android:dba7e28d57f3cef0f836ed",
+        "android_client_info": {
+          "package_name": "com.example.latihan_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOy-9WbMoRdluJXuC92Yr9wuVOS0nBw4w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
