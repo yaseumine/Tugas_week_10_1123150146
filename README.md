@@ -14,43 +14,47 @@ Aplikasi Flutter sederhana untuk mendemonstrasikan fitur Login menggunakan **Fir
 
 ## 📸 Dokumentasi Proyek
 
-Berikut adalah bukti bahwa aplikasi berhasil terhubung dengan Firebase:
+Berikut adalah bukti bahwa aplikasi berhasil terhubung dengan Firebase dan berjalan dengan baik:
 
-|            Halaman Login             |         Dialog Login Sukses          | Firebase Console |
-| :----------------------------------: | :----------------------------------: | :--------------: |
-|      _(Ganti gambar_login.png)_      |     _(Ganti gambar_sukses.png)_      |
-| ![Login UI](assets/gambar_login.png) | ![Success](assets/gambar_sukses.png) |
+|            Halaman Login             |         Dialog Login Sukses          |           Firebase Console            |
+| :----------------------------------: | :----------------------------------: | :-----------------------------------: |
+| ![Login UI](assets/gambar_login.png) | ![Success](assets/gambar_sukses.png) | ![Console](assets/gambar_console.png) |
+|       _(Tampilan Form Login)_        |       _(Notifikasi UID User)_        |          _(Data User Masuk)_          |
 
-> _Catatan: Gambar disimpan di dalam folder `assets/`._
+> **Catatan:** Gambar dokumentasi tersimpan di dalam folder `assets/`.
 
 ---
 
-## 📝 Ringkasan Langkah Integrasi (Sesuai Tugas)
+## 📝 Ringkasan Langkah Integrasi
 
-Berikut adalah langkah singkat yang dilakukan dalam kode ini:
+Berikut adalah langkah-langkah teknis yang diterapkan dalam proyek ini:
 
-1.  **Konfigurasi Project:** Menghubungkan Flutter dengan Firebase menggunakan `flutterfire configure` (Android & Web).
-2.  **Setup `main.dart`:** Menambahkan `Firebase.initializeApp()` dan mengubah `main()` menjadi `async` agar koneksi siap sebelum aplikasi jalan.
+1.  **Konfigurasi Project:**
+    - Menghubungkan Flutter dengan Firebase Console.
+    - Mengenerate file `firebase_options.dart` menggunakan `flutterfire configure`.
+2.  **Setup `main.dart`:**
+    - Menambahkan inisialisasi `Firebase.initializeApp()`.
+    - Mengubah fungsi `main()` menjadi `async` agar koneksi database siap sebelum aplikasi dijalankan.
 3.  **Halaman Login (`login.dart`):**
-    - Membuat `TextEditingController` untuk menangkap input Email & Password.
-    - Menggunakan `FirebaseAuth.instance.signInWithEmailAndPassword` untuk proses login.
-    - Menambahkan _Error Handling_ (`try-catch`) untuk menangani kesalahan login.
-    - Menampilkan `AlertDialog` berisi UID User jika login berhasil.
+    - Implementasi `TextEditingController` untuk input Email & Password.
+    - Menggunakan method `FirebaseAuth.instance.signInWithEmailAndPassword`.
+    - Menambahkan **Error Handling** (`try-catch`) untuk menangani kegagalan login (misal: password salah).
+    - Menampilkan `AlertDialog` berisi **UID User** sebagai bukti login berhasil.
 
 ---
 
 ## 🚀 Cara Menjalankan Project (How to Run)
 
-Ikuti langkah ini jika ingin menjalankan project di komputer lain:
+Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer lokal:
 
 ### 1. Prasyarat
 
-- Sudah install **Flutter SDK**.
-- Koneksi Internet (untuk download library).
+- Sudah menginstal **Flutter SDK**.
+- Koneksi Internet stabil (untuk mengunduh _dependencies_).
 
 ### 2. Instalasi Library
 
-Buka terminal di folder project, lalu ketik:
+Buka terminal di dalam folder project, lalu jalankan perintah:
 
 ```bash
 flutter pub get
